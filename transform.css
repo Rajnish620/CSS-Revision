@@ -1,0 +1,76 @@
+/* ========== 2D Translation: Moves the element horizontally on X-axis ========== */
+.translateX-example {
+    width: 100px;
+    height: 100px;
+    background-color: lightcoral;
+    margin: 20px;
+}
+
+.translateX-example:hover {
+    transform: translateX(25px);
+}
+
+/* ========== 2D Translation: Moves the element vertically on Y-axis ========== */
+.translateY-example {
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+    margin: 20px;
+    color:azure;
+    transition: 1s;
+}
+.translateY-examples {
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+    margin: 20px;
+    color:azure;
+    transition: 1s;
+    box-shadow: -6px 9px 11px 2px black;
+    border-radius: 50%;
+}
+.translateY-examples div{
+    width: 80px;
+    height: 100px;
+    margin-left:10px;
+   background-color: bisque;
+   color: brown;
+   font-size: 30px;
+   text-align: center;
+   font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+   
+   
+   
+    border-radius: 50%;
+}
+.translateY-example:hover {
+    transform: translateX(300px);
+}
+.translateY-examples:hover {
+    transform: translateY(300px);
+    
+}
+
+/* ========== 2D Translation: Moves the element on both X and Y axes ========== */
+.translate-example {
+    width: 100px;
+    height: 100px;
+    background-color: lightgreen;
+    margin: 20px;
+}
+
+.translate-example:hover {
+    transform: translate(50px, -20px);
+}
+
+/* ========== 2D Rotation: Rotates element around Z-axis in 2D space ========== */
+.rotate-example {
+    width: 100px;
+    height: 100px;
+    background-color: lightgreen;
+    margin: 20px;
+}
+
+.rotate-example:hover {
+    transform: rotate(15deg);
+}
